@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="AIR6/AIR6.vcxproj" Id="92ada547-cc1c-4a76-917e-c7d836eb4d4f" />
+</Solution>
